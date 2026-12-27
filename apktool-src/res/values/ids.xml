@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <id name="bg_list_rl" />
+    <id name="bg_title" />
+    <id name="bg_icon" />
+    <id name="bg_pref_rl" />
+    <id name="bg_pref_title" />
+    <id name="bg_pref_icon" />
+    <id name="seek_bar_ll" />
+    <id name="message" />
+    <id name="seek_bar_rl" />
+    <id name="min_val" />
+    <id name="max_val" />
+    <id name="seekbar" />
+</resources>

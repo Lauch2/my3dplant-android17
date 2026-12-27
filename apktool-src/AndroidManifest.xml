@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.mediatek.mage.my3dplant" platformBuildVersionCode="23" platformBuildVersionName="6.0-2704002">
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <application android:allowBackup="false" android:hardwareAccelerated="true" android:icon="@drawable/ic_plant3d" android:label="@string/app_name" android:localeConfig="@xml/locales_config">
+        <activity android:exported="true" android:icon="@drawable/ic_plant3d" android:label="@string/app_name" android:name="com.mediatek.mage.my3dplant.My3dPlantSettings" android:theme="@style/PlantSettingsTheme"/>
+        <activity android:exported="true" android:label="@string/app_name" android:name="com.mediatek.mage.my3dplant.My3dPlantActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="true" android:label="@string/title_activity_main" android:name="com.mediatek.mage.my3dplant.My3dPlantWallpaperService" android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService"/>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper"/>
+        </service>
+    </application>
+</manifest>

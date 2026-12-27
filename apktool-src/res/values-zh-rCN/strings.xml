@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">我的3D植物</string>
+    <string name="bg_image">背景图</string>
+    <string name="bg_title">背景颜色</string>
+    <string name="charging_anim">充电动画</string>
+    <string name="enable_light">日间模式</string>
+    <string name="enable_light_summary">设定仅限日间模式</string>
+    <string name="micro_detection">麦克风侦测</string>
+    <string name="micro_detection_summary">设定3D植物随着音量摆动</string>
+    <string name="negative_msg">拒绝</string>
+    <string name="permission_msg">3D植物需要麦克风权限才能随着音乐摆动</string>
+    <string name="positive_msg">允许</string>
+    <string name="seek_bar_max">疯狂</string>
+    <string name="seek_bar_min">少许</string>
+    <string name="seek_bar_text">疯狂(100%)</string>
+    <string name="seek_bar_title">移动灵敏度</string>
+    <string name="settings">3D植物动态壁纸</string>
+    <string name="title_activity_main">我的3D植物</string>
+    <string name="wp_describe">互动性3D植物</string>
+</resources>

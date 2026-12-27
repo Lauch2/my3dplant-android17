@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My 3D Plant</string>
+    <string name="bg_image">Background image</string>
+    <string name="bg_title">Background color</string>
+    <string name="charging_anim">Charging animation</string>
+    <string name="enable_light">Enable the daytime light</string>
+    <string name="enable_light_summary">The light change by the diurnal variation</string>
+    <string name="micro_detection">Microphone detection</string>
+    <string name="micro_detection_summary">3D Plant will dance with volume changing</string>
+    <string name="night_rest">Night rest</string>
+    <string name="night_rest_summary">Calm the plant between 22:00 and 06:00</string>
+    <string name="lock_rotation">Lock rotation</string>
+    <string name="lock_rotation_summary">Ignore tilt and swipe rotation</string>
+    <string name="first_run_hint">First-run hint</string>
+    <string name="first_run_hint_summary">Show a hint the first time the settings open</string>
+    <string name="bloom_dbltap">Double-tap bloom</string>
+    <string name="bloom_dbltap_summary">Double-tap the plant for a bloom instead of opening settings</string>
+    <string name="seek_bar_max">Crazy</string>
+    <string name="seek_bar_min">Little</string>
+    <string name="seek_bar_text">Crazy(100%)</string>
+    <string name="seek_bar_title">Motion sensitivity</string>
+    <string name="settings">3D plant live wallpaper</string>
+    <string name="title_activity_main">My 3D Plant</string>
+    <string name="wp_describe">Interactive 3D plant, run on MAGE 3D engine</string>
+</resources>

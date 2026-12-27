@@ -1,0 +1,183 @@
+Manifest-Version: 1.0
+Created-By: 1.7.0_65 (Oracle Corporation)
+
+Name: assets/floor-yellow.png
+SHA1-Digest: 76Ig12Y8iDgBm/YY3mtZPiG+Ht4=
+
+Name: assets/shadow.vert
+SHA1-Digest: ixphRbG7Cf84kpSgWlOHqH78sZY=
+
+Name: assets/leaf.vert
+SHA1-Digest: jr6gTHDyyQdRVXxfx+3pEgWMkIA=
+
+Name: res/drawable/brown.9.png
+SHA1-Digest: qEsf51emVzDYaCp8JJfsnP+LHGs=
+
+Name: lib/mips/libja3m.so
+SHA1-Digest: cQD83XujpRrxKWipqzDIceKxOv0=
+
+Name: res/layout/bg_preference.xml
+SHA1-Digest: JZBhA4TZn73HHV+B538u08u1q3s=
+
+Name: lib/mips64/libja3m.so
+SHA1-Digest: XtHxcAAXRBA9IrnSAzYkAISbEtw=
+
+Name: res/drawable/green.9.png
+SHA1-Digest: 8D/mgd9zO5s9neL9KUy2KHZT5a0=
+
+Name: lib/arm64-v8a/libja3m.so
+SHA1-Digest: ceHPppwUHUF6s/A0gRCWUurbZlQ=
+
+Name: assets/shadow.sp
+SHA1-Digest: ReZ5rJzGrkYqEX1+TVwYqEdw4AU=
+
+Name: assets/perlin_noise.png
+SHA1-Digest: fTJZoncuAuTwgzKXb4cNooctw/U=
+
+Name: lib/x86/libja3m.so
+SHA1-Digest: r1hHfQ0OIFVaxZyEq4e1RWUAViY=
+
+Name: assets/double_a.png
+SHA1-Digest: leoPa0wQfWmBCV04k1UM07MGHj4=
+
+Name: assets/leaf_A_01_.png
+SHA1-Digest: u/WcXoffTaPtRTSqpBXeBz54t3o=
+
+Name: assets/firefly.mat
+SHA1-Digest: 1c6SqthpRxy5x72oKe6hzlLM140=
+
+Name: res/drawable-hdpi-v4/ic_plant3d.png
+SHA1-Digest: Qcq05Rr2GKQc0xSxBEqDIC9mzn0=
+
+Name: assets/shadow.mat
+SHA1-Digest: 0nIDEFGhVbwwfxwUwIrgWgXcgx0=
+
+Name: res/xml/settings.xml
+SHA1-Digest: motn9jnhrMp8hqAIjurzg+G+LYw=
+
+Name: res/drawable-xxxhdpi-v4/ic_plant3d.png
+SHA1-Digest: cm092MBE+XsIdjOqsZ5Tw38/Ybw=
+
+Name: res/drawable/blue.9.png
+SHA1-Digest: a40tNC2iqTjITvHGw6WKzoO3I4o=
+
+Name: assets/floor-blue.png
+SHA1-Digest: GsMq0SkjQ3qezC+oEIbiFDElyHM=
+
+Name: assets/firefly.png
+SHA1-Digest: ldbxc0HRaYO6JAtrwluIUIXa4vw=
+
+Name: assets/floor-red.png
+SHA1-Digest: q2Xu4j8wudmBSPID1mQzTJCLwJU=
+
+Name: lib/armeabi/libBugly.so
+SHA1-Digest: Vsqoe8k325SwSuSWyO+J91Jfbks=
+
+Name: res/drawable-ldpi-v4/ic_plant3d.png
+SHA1-Digest: qK/43UDRCmwMEheuAhzNWR2eqlA=
+
+Name: res/drawable-xxhdpi-v4/ic_plant3d.png
+SHA1-Digest: rh5r4/EQ5gwofCBafJfksO/J5Hg=
+
+Name: assets/leaf_A_03_.png
+SHA1-Digest: lRkKrIMwiXln9tyL0LqNJ+zTCnE=
+
+Name: assets/single_a.png
+SHA1-Digest: eI9XeDbeAerMlYb0og4j8Eo2kps=
+
+Name: res/drawable-mdpi-v4/ic_plant3d.png
+SHA1-Digest: JKAiQRY+mTZzkTHMTbSh7FEg4yk=
+
+Name: resources.arsc
+SHA1-Digest: XSRYb99/jrI68vOMB8TnaW2X1cs=
+
+Name: assets/firefly.glo
+SHA1-Digest: 2bki+yXZ6QZ8zD5OVavhJlvgVTc=
+
+Name: assets/soil.jpg
+SHA1-Digest: wHzCjGCkGz+3Ad5V38jZxDmiJ3c=
+
+Name: res/drawable/purple.9.png
+SHA1-Digest: QSLIUzYNmza7R+erWHmxWNpeA2U=
+
+Name: assets/my_3d_plant.txt
+SHA1-Digest: 3lCvGDST48AbmcqWQY0R4LE/+fU=
+
+Name: res/layout/bg_list_item.xml
+SHA1-Digest: IpGp33a4MJXd1xN7xakb9C6VcMo=
+
+Name: AndroidManifest.xml
+SHA1-Digest: PieNSeAKPTJRYuCP5FhesAjeWHs=
+
+Name: assets/plant3_pot_sm2_nl.glo
+SHA1-Digest: zjUF1wBo1v/oeQY833SqxQuZT38=
+
+Name: res/drawable/gray.9.png
+SHA1-Digest: Q1+CVAf2EbpR42WUzzTg4LhyT6Y=
+
+Name: res/drawable/red.9.png
+SHA1-Digest: OyCbCnWn8ncPFAR9uV5npbmaNYo=
+
+Name: lib/x86/libBugly.so
+SHA1-Digest: VBsuoKECBsrNmHBbNNUbRp8m9CE=
+
+Name: assets/leaf02_.png
+SHA1-Digest: Tjtzr0Er3FClw5XFeKxHXsSkMV8=
+
+Name: res/drawable/ic_plant3d.png
+SHA1-Digest: DCY6oaIRonrcxlwLGyl6Vv8ONhg=
+
+Name: assets/floor-green.png
+SHA1-Digest: R9/Ds2lSWMab8mMigkATez8SFBw=
+
+Name: lib/x86_64/libja3m.so
+SHA1-Digest: XCUWjj9gJ0kz7tqlh/pyf8SCQto=
+
+Name: assets/leaf.mat
+SHA1-Digest: NUldhxKnWz2adrsoIG1PbZTZdEU=
+
+Name: assets/leaf.frag
+SHA1-Digest: SOGDG7rCUKbGZ+4LSLhCjwHDHPE=
+
+Name: assets/leaf_A_02_.png
+SHA1-Digest: 6KdJ2Q8oLUAyEHUQnhV9q2HEgtw=
+
+Name: classes.dex
+SHA1-Digest: 13p3WwWiJ47oGL63R/mQZhqnb8I=
+
+Name: res/layout/seek_bar_preference.xml
+SHA1-Digest: iyX4gU4mJyaZ3RuiyNO2/ZHI6l8=
+
+Name: res/xml/wallpaper.xml
+SHA1-Digest: Q70fZzF4g9/luSgUNmO3SUaqI9U=
+
+Name: assets/floor.png
+SHA1-Digest: 7bcgMF596reiKY8G/HNMD3ukZ3w=
+
+Name: assets/leaf.sp
+SHA1-Digest: 8aWZdlHVJUVNJ8a1td06ZJEec/E=
+
+Name: res/drawable/yellow.9.png
+SHA1-Digest: YwqXlVQzdoymaw0ugQsQCShBuBc=
+
+Name: lib/armeabi-v7a/libja3m.so
+SHA1-Digest: rKFWv8U530FOh8QzDAojRmBcOaE=
+
+Name: assets/floor-purple.png
+SHA1-Digest: U9EfZrsMnTUQCjvIJXPITsYYh5o=
+
+Name: assets/truck.jpg
+SHA1-Digest: o/oGZzon3LgA5CGN9a9x57+znR4=
+
+Name: assets/shadow.frag
+SHA1-Digest: bW3mSeEftle6NfjxQpJFj3exvaI=
+
+Name: lib/armeabi/libja3m.so
+SHA1-Digest: CuqJoXfXl2C8DASoFC3rLQKCekE=
+
+Name: res/drawable-xhdpi-v4/ic_plant3d.png
+SHA1-Digest: oOl4EZVvwf228fj0yiaOqf8UhgY=
+
+Name: assets/floor-brown.png
+SHA1-Digest: +nbbQZaJTHX9VHobYNPaEJAGy5I=
+

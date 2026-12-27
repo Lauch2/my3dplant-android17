@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/seek_bar_ll" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:id="@id/message" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/seek_bar_text" />
+    <RelativeLayout android:orientation="horizontal" android:id="@id/seek_bar_rl" android:paddingLeft="20.0dp" android:paddingTop="10.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:id="@id/min_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/seek_bar_min" android:layout_alignParentLeft="true" />
+        <TextView android:id="@id/max_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/seek_bar_max" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <SeekBar android:id="@id/seekbar" android:paddingLeft="30.0dp" android:paddingTop="10.0dp" android:paddingRight="30.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wallpaper android:description="@string/wp_describe" android:settingsActivity="com.mediatek.mage.my3dplant.My3dPlantSettings" android:thumbnail="@drawable/ic_plant3d"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

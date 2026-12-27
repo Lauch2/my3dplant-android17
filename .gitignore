@@ -1,0 +1,36 @@
+# Build tools / binaries (fetched at build time, never committed)
+tools/
+
+# Binaries & packages
+*.apk
+*.apks
+*.jar
+
+# Signing material (never commit)
+keystore/
+*.jks
+*.keystore
+.storepass
+storepass.txt
+
+# Build output
+build/
+coordination/build/
+*.unsigned.apk
+*-aligned-signed*.apk
+
+# Coordination artifacts (logs, reports, keystore — stay in the working clone)
+coordination/
+decompiled/
+*.log
+testlog_*.txt
+shot_*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.swp

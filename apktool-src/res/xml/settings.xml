@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreference android:title="@string/enable_light" android:key="enableLight" android:summary="@string/enable_light_summary" android:defaultValue="true" />
+    <SwitchPreference android:title="@string/charging_anim" android:key="chargingAnim" android:defaultValue="true" />
+    <SwitchPreference android:title="Rotate on swipe" android:key="swipeSpin" android:summary="Spin the plant when swiping between home screens" android:defaultValue="true" />
+    <SwitchPreference android:title="@string/lock_rotation" android:key="lockRotation" android:summary="@string/lock_rotation_summary" android:defaultValue="false" />
+    <SwitchPreference android:title="@string/night_rest" android:key="nightRest" android:summary="@string/night_rest_summary" android:defaultValue="false" />
+    <SwitchPreference android:title="@string/first_run_hint" android:key="firstRunHint" android:summary="@string/first_run_hint_summary" android:defaultValue="true" />
+    <SwitchPreference android:title="@string/bloom_dbltap" android:key="bloomDblTap" android:summary="@string/bloom_dbltap_summary" android:defaultValue="false" />
+    <com.mediatek.mage.my3dplant.SeekBarPreference android:persistent="true" android:title="@string/seek_bar_title" android:key="motionSensitivity" android:defaultValue="1.0" android:dialogTitle="@string/seek_bar_title" />
+    <com.mediatek.mage.my3dplant.BgListPreference android:persistent="true" android:entries="@array/bg_items" android:layout="@layout/bg_preference" android:title="@string/bg_title" android:key="bgColor" android:defaultValue="@drawable/gray" android:entryValues="@array/bg_values" />
+</PreferenceScreen>

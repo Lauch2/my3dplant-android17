@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">我的3D植物</string>
+    <string name="bg_image">背景圖</string>
+    <string name="bg_title">背景顏色</string>
+    <string name="charging_anim">充電動畫</string>
+    <string name="enable_light">日間模式</string>
+    <string name="enable_light_summary">設定僅限日間模式</string>
+    <string name="micro_detection">麥克風偵測</string>
+    <string name="micro_detection_summary">設定3D植物隨著音量擺動</string>
+    <string name="negative_msg">拒絕</string>
+    <string name="permission_msg">3D植物需要麥克風權限才能隨著音樂擺動</string>
+    <string name="positive_msg">允許</string>
+    <string name="seek_bar_max">瘋狂</string>
+    <string name="seek_bar_min">少許</string>
+    <string name="seek_bar_text">瘋狂(100%)</string>
+    <string name="seek_bar_title">移動靈敏度</string>
+    <string name="settings">3D植物動態桌布</string>
+    <string name="title_activity_main">我的3D植物</string>
+    <string name="wp_describe">互動性3D植物</string>
+</resources>

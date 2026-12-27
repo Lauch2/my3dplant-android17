@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My 3D Plant</string>
+    <string name="bg_image">Háttérkép</string>
+    <string name="bg_title">Háttérszín</string>
+    <string name="charging_anim">Töltőanimáció</string>
+    <string name="enable_light">Nappali világítás bekapcsolása</string>
+    <string name="enable_light_summary">A világítás a nappali változás szerint változik</string>
+    <string name="micro_detection">Mikrofonfelismerés</string>
+    <string name="micro_detection_summary">A 3D-növény a hangerő változásával mozogni fog</string>
+    <string name="night_rest">Éjszakai pihenés</string>
+    <string name="night_rest_summary">22:00 és 06:00 között nyugodt mozgás</string>
+    <string name="lock_rotation">Forgatás tiltása</string>
+    <string name="lock_rotation_summary">A dőlés és a lapozásforgatás elkerülése</string>
+    <string name="first_run_hint">Első indítási tipp</string>
+    <string name="first_run_hint_summary">Megnyitáskor egyszeri tipp megjelenítése</string>
+    <string name="bloom_dbltap">Kettős koppintás virágzás</string>
+    <string name="bloom_dbltap_summary">Dupla koppintás a növényre: virágzás a beállítások helyett</string>
+    <string name="seek_bar_max">Nagy</string>
+    <string name="seek_bar_min">Kis</string>
+    <string name="seek_bar_text">Nagy(100%)</string>
+    <string name="seek_bar_title">Mozgásérzékenység</string>
+    <string name="settings">3D-növény élő tapéta</string>
+    <string name="title_activity_main">My 3D Plant</string>
+    <string name="wp_describe">Interaktív 3D-növény, fut a MAGE 3D motoron</string>
+</resources>

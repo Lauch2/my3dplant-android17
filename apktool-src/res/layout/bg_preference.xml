@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/bg_pref_rl" android:paddingLeft="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/bg_pref_title" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/bg_title" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/bg_pref_icon" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_alignParentRight="true" android:contentDescription="@string/bg_image" />
+</RelativeLayout>

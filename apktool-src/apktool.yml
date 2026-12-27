@@ -1,0 +1,20 @@
+version: 3.0.3
+apkFileName: plant.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 24
+  targetSdkVersion: 37
+versionInfo:
+  versionCode: 14
+  versionName: 3.8
+resourcesInfo:
+  packageId: 127
+  keepRawValues: true
+doNotCompress:
+- arsc
+- jpg
+- png
+- assets/leaf.mat
+- assets/shadow.mat
